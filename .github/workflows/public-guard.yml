@@ -15,5 +15,5 @@ jobs:
           set -eu
           bad=$(git ls-files | grep -E '(^|/)(src|tests|core|web_backend|packaging|node_modules)/|\.(py|pyc|map|pem|key|p12|pfx|jks|keystore|log|sqlite|db|iss)$|(^|/)\.env' || true)
           [ -z "$bad" ] || { echo "Private-looking files are tracked:"; echo "$bad"; exit 1; }
-          hits=$(git grep -nIE -e '-----BEGIN ([A-Z]+ )?PRIVATE KEY-----' -e 'gh[pousr]_[A-Za-z0-9]{36,}' -e 'github_pat_[A-Za-z0-9_]{40,}' -e 'AKIA[0-9A-Z]{16}' -e 'sourceMappingURL' || true)
+          hits=$(git grep -nIE -e '-----BEGIN ([A-Z]+ )?PRIVATE KEY-----' -e 'gh[pousr]_[A-Za-z0-9]{36,}' -e 'github_pat_[A-Za-z0-9_]{40,}' -e 'AKIA[0-9A-Z]{16}' -e 'sourceMappingURL' -- . ':!.github/workflows/public-guard.yml' || true)
           [ -z "$hits" ] || { echo "Secret-like or source-map content:"; echo "$hits"; exit 1; }
