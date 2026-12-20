@@ -21,5 +21,3 @@ LUXENIEL's original source code, compiled builds, documentation, user-interface 
 ## What is not covered
 Third-party libraries and tools keep their own licences, which are unaffected. See `NOTICE.md`.
 
-## What source protection can and cannot do
-Copyright is a legal right, not a technical barrier. Code that runs in a browser (HTML, CSS, JavaScript, WebAssembly) can always be read by the person using it. Packaging, byte-compilation or obfuscation raises effort for a reverse engineer but does not make reverse engineering impossible. See `docs/architecture/PRIVATE_PUBLIC_REPOSITORIES.md`.
