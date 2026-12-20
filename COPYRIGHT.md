@@ -4,11 +4,8 @@ LUXENIEL is **proprietary software. All rights reserved.**
 
 | Item | Value |
 |---|---|
-| Copyright holder | [LEGAL NAME - TO BE SUPPLIED] |
-| Holder address / jurisdiction | [TO BE SUPPLIED] |
-| Year(s) of first publication / effective date | [TO BE SUPPLIED] |
-| Copyright registration number (if any) | [TO BE SUPPLIED - none is claimed here] |
-| Licensing contact | [TO BE SUPPLIED] |
+| Copyright holder | [Mehdi Alireza] |
+| Year(s) of first publication / effective date | [2026] |
 
 No legal details have been supplied to the project, so none are stated. They must be filled in by the holder; this file has not had legal review.
 
