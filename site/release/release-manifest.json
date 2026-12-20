@@ -1,0 +1,40 @@
+{
+  "artifacts": [
+    {
+      "arch": "any Android device",
+      "edition": "app",
+      "evidence": null,
+      "file": "Luxeniel-0.9.0.apk",
+      "format": "apk",
+      "install": "Download on the phone, allow installs from this source when Android asks, then open the file.",
+      "maturity": "Source Implemented",
+      "notes": null,
+      "platform": "android",
+      "requirements": "Debug-signed test build, not a Play Store build. Not verified on a real device in the project records.",
+      "sha256": "b5aa747b3442e7db0345395cca38ada1a749385f3eba97934b395cf074124ad8",
+      "signed": false,
+      "size": 353728,
+      "version": "0.9.0"
+    },
+    {
+      "arch": "x64 (Windows 10 or later)",
+      "edition": "installer",
+      "evidence": "docs/verification/P11_J_windows_owner_evidence.md",
+      "file": "Luxeniel-Setup-0.9.0.exe",
+      "format": "exe",
+      "install": "Run the installer (administrator rights needed). Windows SmartScreen will warn because the file is unsigned.",
+      "maturity": "Build Verified",
+      "notes": null,
+      "platform": "windows",
+      "requirements": "Windows 10/11 64-bit. Unsigned. Installed and run once on one Windows 11 PC by the owner.",
+      "sha256": "a196c1a1e8767d5beb35d659128647cd5426f7af85e52e537cbaa7729fe04b5f",
+      "signed": false,
+      "size": 14201734,
+      "version": "0.9.0"
+    }
+  ],
+  "integrity": "SHA-256, self-attested; no signature exists (signed=false for every artefact)",
+  "product": "LUXENIEL",
+  "schema": "luxeniel-release-manifest/1",
+  "version": "0.9.0"
+}

@@ -1,0 +1,19 @@
+# LUXENIEL PUBLIC repository guard. STATUS: WRITTEN, NEVER RUN (no repository exists, KI-0151).
+# Copy to LUXENIEL/.github/workflows/public-guard.yml (the name matches `public-*.yml` in scripts/public_manifest.json).
+# The Python leak checker is deliberately NOT in the public repo (no .py files may be published), so this guard is plain shell:
+# a coarse second net. The authoritative check runs in private CI on the exported tree BEFORE anything is pushed here.
+name: public-guard
+on: [push, pull_request]
+permissions: { contents: read }
+jobs:
+  guard:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Refuse private-looking material
+        run: |
+          set -eu
+          bad=$(git ls-files | grep -E '(^|/)(src|tests|core|web_backend|packaging|node_modules)/|\.(py|pyc|map|pem|key|p12|pfx|jks|keystore|log|sqlite|db|iss)$|(^|/)\.env' || true)
+          [ -z "$bad" ] || { echo "Private-looking files are tracked:"; echo "$bad"; exit 1; }
+          hits=$(git grep -nIE -e '-----BEGIN ([A-Z]+ )?PRIVATE KEY-----' -e 'gh[pousr]_[A-Za-z0-9]{36,}' -e 'github_pat_[A-Za-z0-9_]{40,}' -e 'AKIA[0-9A-Z]{16}' -e 'sourceMappingURL' || true)
+          [ -z "$hits" ] || { echo "Secret-like or source-map content:"; echo "$hits"; exit 1; }

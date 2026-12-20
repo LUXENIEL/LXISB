@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Luxeniel Web</title>
+<meta name="theme-color" content="#000000"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="web.css"></head>
+<body>
+<header class="lx-header">
+<h1 class="lx-brand"><picture><source media="(max-width:639px)" srcset="brand/mark-40h.png 1x, brand/mark-56h.png 1.4x"><img src="brand/header-64h.png" srcset="brand/header-64h.png 1x, brand/header-96h.png 1.5x" width="280" height="64" alt="Luxeniel"></picture><span class="lx-sub">Web</span></h1>
+<p class="lx-chip" id="net-chip" role="status">Checking connection…</p>
+<button id="intro" type="button" aria-haspopup="dialog">Introduction</button>
+</header>
+<p id="msg" role="status" aria-live="polite">Loading…</p>
+<main>
+<dialog id="intro-dlg" class="intro-dlg"></dialog>
+<section class="panel" aria-labelledby="h-mode"><div class="sec"><h2 id="h-mode">What this page can and cannot do</h2><p>The standalone Web edition runs entirely in your browser.</p></div>
+<p><a href="connect.html">Connect to a Luxeniel backend (only if this copy was configured for one)</a></p>
+<p>This is the standalone Web edition. It runs entirely in your browser, makes no network requests (CSP <code>connect-src 'none'</code>) and sends nothing anywhere.
+A web page cannot read installed software, drivers, firmware, serial numbers or disk health. For those, import a Device Passport exported by the Windows edition or an authorised collector.</p></section>
+<section class="panel" aria-labelledby="h-cap"><div class="sec"><h2 id="h-cap">Browser capability check</h2><p>Values reported by this browser.</p></div>
+<button id="detect" type="button">Check this browser</button>
+<table id="caps" tabindex="0" hidden><caption>Browser-reported values (not verified hardware facts)</caption><thead><tr><th scope="col">Capability</th><th scope="col">Status</th><th scope="col">Value</th><th scope="col">Limitation</th></tr></thead><tbody></tbody></table>
+<h3 id="h-no" hidden>Not available to any web page</h3><ul id="no" hidden></ul>
+<button id="save-caps" type="button" hidden>Download browser report (JSON)</button></section>
+<section class="panel" aria-labelledby="h-imp"><div class="sec"><h2 id="h-imp">Import a Device Passport or browser report</h2><p>Open a file exported by the Windows edition or a collector.</p></div>
+<label>Choose a .json file <input id="file" type="file" accept="application/json,.json"></label>
+<div id="imported"></div></section>
+</main>
+<footer class="lx-footer"><p>Designed and built by Mehdi Alireza. Copyright © 2026 Mehdi Alireza. All rights reserved. Proprietary software. Installable and usable offline after the first visit. This page stores only its own program files in the browser cache, never your reports or tokens.</p></footer>
+<script src="pwa.js"></script><script src="capabilities.js"></script><script src="viewer.js"></script><script src="web.js"></script><script src="about.js"></script>
+</body></html>

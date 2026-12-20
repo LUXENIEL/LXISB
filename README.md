@@ -1,97 +1,26 @@
-<div align="center">
-
-<img src="./favicon.svg" alt="LUXENIEL" width="180"/>
-
 # LUXENIEL
 
-### **The Light of Intelligence**
+**The Light of Intelligence.** Offline-first device intelligence: device inventory and passport, diagnostics, read-only security posture, compatibility checks and reports.
 
-*Exploring what intelligence can become.*
+## Download (v0.9.0)
 
-</div>
+| Platform | File | Notes |
+|---|---|---|
+| Windows 10/11 (64-bit) | [Luxeniel-Setup-0.9.0.exe](https://github.com/LUXENIEL/LXISB/releases/download/v0.9.0/Luxeniel-Setup-0.9.0.exe) | Unsigned installer: Windows SmartScreen will warn. Needs administrator rights. |
+| Android | [Luxeniel-0.9.0.apk](https://github.com/LUXENIEL/LXISB/releases/download/v0.9.0/Luxeniel-0.9.0.apk) | Debug-signed test build (not Play Store). Allow "install unknown apps" for your browser when asked. |
 
----
+All releases: <https://github.com/LUXENIEL/LXISB/releases>
 
-## ✦ LUXENIEL
+### Verify your download
+Compare the SHA-256 value with `SHA256SUMS` on the release page.
 
-LUXENIEL is an independent exploration of **intelligence, creation, and what lies beyond the known.**
+- Windows (PowerShell): `Get-FileHash .\Luxeniel-Setup-0.9.0.exe -Algorithm SHA256`
+- Android/Linux: `sha256sum Luxeniel-0.9.0.apk`
 
-We explore ideas, technologies, and systems at the intersection of **light, knowledge, intelligence, and possibility.**
+The checksum detects corruption only. Nothing is code-signed yet.
 
-Our work is guided by curiosity rather than limitation.
+## What is in this repository
+Product website (`site/`), the static Web/PWA frontend (`platforms/web/`), brand assets and public notices. The application source code is **not** published here.
 
-We build, explore, learn, and evolve.
-
----
-
-## ◇ The Meaning
-
-**LUX** — *Light*
-
-The **-IEL** evokes the celestial and angelic naming tradition.
-
-Together, **LUXENIEL** represents:
-
-> **The Light of Intelligence**
-
-Light is more than illumination.
-
-It is a metaphor for discovery, knowledge, clarity, understanding, and emergence.
-
----
-
-## ✧ Philosophy
-
-> **From Light to Intelligence.**
-> **From Intelligence to Wisdom.**
-> **From Wisdom to Beyond.**
-
-Intelligence is not the end.
-
-Wisdom is not the end.
-
-There is always something beyond what we currently understand.
-
----
-
-## ◈ Exploration
-
-LUXENIEL explores the space between what is known and what may become possible.
-
-Ideas may become research.
-
-Research may become technology.
-
-Technology may become something entirely new.
-
-We do not define the destination too early.
-
-We explore the path.
-
----
-
-## ∞ Beyond
-
-The most interesting questions are often the ones without final answers.
-
-**What is intelligence?**
-
-**What can intelligence become?**
-
-**What lies beyond it?**
-
-LUXENIEL exists to explore those questions.
-
----
-
-<div align="center">
-
-### **LUXENIEL**
-
-**The Light of Intelligence**
-
-*From Light to Intelligence.*
-*From Intelligence to Wisdom.*
-*From Wisdom to Beyond.*
-
-</div>
+## Licence
+Proprietary software. All rights reserved. No open-source licence is granted. See [LICENSE](LICENSE), [COPYRIGHT.md](COPYRIGHT.md) and [NOTICE.md](NOTICE.md).

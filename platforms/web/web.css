@@ -1,0 +1,44 @@
+/* Luxeniel Web (P11-C2). Colours only from tokens.css (copy of assets/brand/design-tokens.css). */
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--lx-bg);color:var(--lx-fg);font:16px/1.5 var(--lx-font-ui);overflow-wrap:anywhere}
+.lx-header{display:flex;align-items:center;gap:var(--lx-s4);background:var(--lx-black);color:var(--lx-ivory);padding:var(--lx-s2) var(--lx-s5);border-bottom:1px solid var(--lx-gold);min-height:4.5rem}
+.lx-brand{margin:0;flex:1;display:flex;align-items:center;gap:var(--lx-s4);line-height:0}
+.lx-brand img{display:block;height:3.5rem;width:auto;max-width:100%}
+.lx-sub{line-height:1.2;color:var(--lx-gold-bright);font-family:var(--lx-font-display);letter-spacing:.08em;text-transform:uppercase;font-size:.95rem}
+.lx-chip{margin:0;padding:var(--lx-s1) var(--lx-s3);border:1px solid var(--lx-gold);border-radius:999px;font-size:.85rem;color:var(--lx-ivory);white-space:nowrap}
+.lx-chip::before{content:"\25CF\00a0";color:var(--lx-ok)}
+.lx-chip[data-state="offline"]::before{content:"\25CB\00a0";color:var(--lx-warn)}
+#msg{margin:0;padding:var(--lx-s2) var(--lx-s5);background:var(--lx-card);border-bottom:1px solid var(--lx-line);min-height:2.4rem;color:var(--lx-fg-muted)}
+main{max-width:56rem;margin:0 auto;padding:var(--lx-s5);display:grid;grid-template-columns:minmax(0,1fr);gap:var(--lx-s5)}
+main>*{min-width:0}
+.panel{background:var(--lx-card);border:1px solid var(--lx-line);border-radius:var(--lx-r3);padding:var(--lx-s5) var(--lx-s5);box-shadow:var(--lx-shadow-1)}
+.panel>h2{margin:0 0 var(--lx-s3);font-size:1.25rem;line-height:1.3}
+a{color:var(--lx-accent-text)}
+code,pre{font-family:var(--lx-font-mono)}
+pre{white-space:pre-wrap;background:var(--lx-bg);padding:var(--lx-s3);border-radius:var(--lx-r1)}
+table{width:100%;text-align:left;border-collapse:collapse;margin:var(--lx-s4) 0}
+caption{text-align:left;color:var(--lx-fg-muted);padding-bottom:var(--lx-s2)}
+th,td{border-bottom:1px solid var(--lx-line);padding:var(--lx-s2) var(--lx-s3);overflow-wrap:anywhere;vertical-align:top}
+th{color:var(--lx-accent-text);white-space:nowrap;overflow-wrap:normal}td{min-width:6rem}
+button{font:inherit;padding:var(--lx-s2) var(--lx-s4);border-radius:var(--lx-r1);border:1px solid var(--lx-accent);background:var(--lx-accent);color:var(--lx-on-accent);cursor:pointer;font-weight:600}
+button:disabled{opacity:.6;cursor:not-allowed}
+input,select{font:inherit;padding:var(--lx-s2);border-radius:var(--lx-r1);border:1px solid var(--lx-line);background:var(--lx-bg);color:var(--lx-fg)}
+label{display:block}input{max-width:100%}
+:focus-visible{outline:var(--lx-focus);outline-offset:2px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:var(--lx-s1) var(--lx-s4)}dd{margin:0;overflow-wrap:anywhere}dt{font-weight:600}
+article{border-top:1px solid var(--lx-line);margin-top:var(--lx-s4);padding-top:var(--lx-s2)}
+nav[aria-label="Other edition"],.lx-footer{max-width:56rem;margin:0 auto;padding:var(--lx-s4) var(--lx-s5);color:var(--lx-fg-muted);font-size:.9rem}
+.lx-footer p{margin:0}
+@media (max-width:639px){.lx-header{padding:var(--lx-s2) var(--lx-s3);gap:var(--lx-s2)}.lx-brand img{height:2.5rem}.lx-sub{font-size:.75rem}.lx-chip{font-size:.75rem;padding:var(--lx-s1) var(--lx-s2);white-space:normal;max-width:9rem}.lx-brand{min-width:0}main{padding:var(--lx-s3)}.panel{padding:var(--lx-s4)}dl{grid-template-columns:minmax(0,1fr)}table{display:block;overflow-x:auto}}
+@media (forced-colors:active){.lx-chip{border:1px solid CanvasText}}
+
+.lx-header button{background:transparent;color:var(--lx-ivory);border:1px solid var(--lx-gold);border-radius:var(--lx-r2);padding:.4rem .95rem;font:inherit;font-size:.85rem;cursor:pointer}
+.intro-dlg{max-width:42rem;width:calc(100% - 2rem);border:1px solid var(--lx-gold);border-radius:var(--lx-r3);background:var(--lx-card);color:var(--lx-fg);padding:var(--lx-s6)}
+.intro-dlg::backdrop{background:color-mix(in srgb,var(--lx-black) 65%,transparent)}.intro-dlg h2{margin-top:0}.intro-credit{font-weight:650;margin:.2rem 0}
+.intro-dlg button{background:var(--lx-grad-gold);color:var(--lx-on-accent);border:1px solid transparent;border-radius:var(--lx-r2);padding:.55rem 1.15rem;font:inherit;font-weight:650;cursor:pointer}
+
+/* Section header: no logo, a light band with a gold edge. The one logo box is on Overview. */
+.sec{margin:calc(-1*var(--lx-s5)) calc(-1*var(--lx-s5)) var(--lx-s4);padding:var(--lx-s4) var(--lx-s5);background:var(--lx-card-2);border-bottom:1px solid var(--lx-line);box-shadow:inset 4px 0 0 var(--lx-gold);border-radius:calc(var(--lx-r3) - 1px) calc(var(--lx-r3) - 1px) 0 0}
+.sec h2{margin:0;font-family:var(--lx-font-display);font-size:1.25rem;font-weight:600;line-height:1.3;letter-spacing:.04em;text-transform:uppercase;color:var(--lx-accent-text)}
+.sec p{margin:var(--lx-s1) 0 0;font-size:.88rem;color:var(--lx-fg-muted)}
+@media (max-width:639px){.sec{margin:calc(-1*var(--lx-s4)) calc(-1*var(--lx-s4)) var(--lx-s4);padding:var(--lx-s3) var(--lx-s4)}}

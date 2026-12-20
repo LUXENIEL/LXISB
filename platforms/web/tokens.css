@@ -1,0 +1,22 @@
+/* LUXENIEL design tokens v1 - colours measured from assets/brand/source/luxeniel-logo-original.png (see docs/brand/BRAND_GUIDELINES.md).
+   Dark is the primary theme (the logo is native to black). Light theme uses darker bronze for TEXT because logo gold fails contrast on light. */
+:root{
+  --lx-black:#000;--lx-ink:#0B0B0F;--lx-surface:#14141A;--lx-surface-2:#1C1C24;--lx-line:#2E2E3A;
+  --lx-gold:#E69A23;--lx-gold-bright:#FDDC64;--lx-gold-glow:#FFFA76;--lx-ivory:#FBF9F5;--lx-cream:#DFCFC2;--lx-muted:#B8B8C4;
+  --lx-ok:#5FD08A;--lx-warn:#FDDC64;--lx-danger:#FF7A7A;--lx-info:#7DB7FF;
+  --lx-font-display:"Cinzel LX","Cinzel","Trajan Pro","Times New Roman",serif;      /* titles only; wordmark itself is the logo image */
+  --lx-font-ui:"Inter Variable","Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --lx-font-mono:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;
+  --lx-s1:.25rem;--lx-s2:.5rem;--lx-s3:.75rem;--lx-s4:1rem;--lx-s5:1.5rem;--lx-s6:2rem;--lx-s7:3rem;
+  --lx-r1:6px;--lx-r2:10px;--lx-r3:16px;--lx-focus:3px solid var(--lx-gold-bright);
+  --lx-shadow-1:0 1px 2px rgba(0,0,0,.5);--lx-shadow-2:0 8px 24px rgba(0,0,0,.55);
+  --lx-bg:var(--lx-ink);--lx-fg:var(--lx-ivory);--lx-fg-muted:var(--lx-muted);--lx-card:var(--lx-surface);--lx-accent:var(--lx-gold);--lx-accent-text:var(--lx-gold-bright);--lx-on-accent:#1A1203;
+  --lx-card-2:#1A1A22;--lx-hover:rgba(253,220,100,.07);--lx-line-soft:rgba(255,255,255,.07);--lx-r4:22px;
+  --lx-grad-gold:linear-gradient(135deg,#FDDC64 0%,#E69A23 100%);--lx-glow:rgba(230,154,35,.16);--lx-ring:rgba(253,220,100,.35);
+  --lx-shadow-3:0 18px 48px rgba(0,0,0,.6);--lx-font-body:"Inter Variable","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
+  --lx-bg:#F6F2EA;--lx-fg:#14141A;--lx-fg-muted:#4A4A57;--lx-card:#fff;--lx-line:#D9D2C6;--lx-accent:#E69A23;--lx-card-2:#F4EFE6;--lx-hover:rgba(122,78,0,.07);--lx-line-soft:rgba(20,20,26,.08);--lx-glow:rgba(230,154,35,.12);--lx-ring:rgba(122,78,0,.3);--lx-shadow-1:0 1px 2px rgba(20,20,26,.08);--lx-shadow-2:0 8px 24px rgba(20,20,26,.12);--lx-shadow-3:0 18px 48px rgba(20,20,26,.16);--lx-accent-text:#7A4E00;--lx-on-accent:#1A1203;
+  --lx-ok:#14683A;--lx-warn:#7A4E00;--lx-danger:#A11A1A;--lx-info:#1B4F9C;--lx-focus:3px solid #7A4E00;color-scheme:light}}
+:root[data-theme="light"]{--lx-bg:#F6F2EA;--lx-card-2:#F4EFE6;--lx-hover:rgba(122,78,0,.07);--lx-line-soft:rgba(20,20,26,.08);--lx-glow:rgba(230,154,35,.12);--lx-ring:rgba(122,78,0,.3);--lx-shadow-1:0 1px 2px rgba(20,20,26,.08);--lx-shadow-2:0 8px 24px rgba(20,20,26,.12);--lx-shadow-3:0 18px 48px rgba(20,20,26,.16);--lx-fg:#14141A;--lx-fg-muted:#4A4A57;--lx-card:#fff;--lx-line:#D9D2C6;--lx-accent-text:#7A4E00;--lx-ok:#14683A;--lx-warn:#7A4E00;--lx-danger:#A11A1A;--lx-info:#1B4F9C;--lx-focus:3px solid #7A4E00;color-scheme:light}

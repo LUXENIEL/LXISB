@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="luxeniel-backend" content="">
+<title>Luxeniel Web - connect</title>
+<meta name="theme-color" content="#000000"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="tokens.css"><link rel="stylesheet" href="web.css"></head>
+<body>
+<header class="lx-header">
+<h1 class="lx-brand"><picture><source media="(max-width:639px)" srcset="brand/mark-40h.png 1x, brand/mark-56h.png 1.4x"><img src="brand/header-64h.png" srcset="brand/header-64h.png 1x, brand/header-96h.png 1.5x" width="280" height="64" alt="Luxeniel"></picture><span class="lx-sub">Web: connect to a backend</span></h1>
+<p class="lx-chip" id="net-chip" role="status">Checking connection…</p>
+</header>
+<p id="msg" role="status" aria-live="polite">Loading…</p>
+<main>
+<section class="panel" aria-labelledby="h-conn"><div class="sec"><h2 id="h-conn">Backend</h2><p>Connect to your own Luxeniel backend.</p></div>
+<p id="where"></p>
+<p>Your access token is kept in this page's memory only. It is not saved, and is lost when you close or reload the page. Only the read-only operations in CONTRACT-WEB-001 can be requested; the backend refuses everything else.</p>
+<label>Access token <input id="token" type="password" autocomplete="off" spellcheck="false"></label>
+<button id="connect" type="button">Connect</button></section>
+<section class="panel" id="info" aria-labelledby="h-info" hidden><div class="sec"><h2 id="h-info">Backend status</h2><p>Reported by the connected backend.</p></div><dl id="info-dl"></dl></section>
+<section class="panel" id="devs" aria-labelledby="h-devs" hidden><div class="sec"><h2 id="h-devs">Devices on the backend</h2><p>Devices known to your backend.</p></div>
+<table><caption>Devices known to the backend (remote_backend)</caption><thead><tr><th scope="col">Device</th><th scope="col">Kind</th><th scope="col">Identity strength</th><th scope="col">Actions</th></tr></thead><tbody id="dev-rows"></tbody></table>
+<div id="detail"></div></section>
+<section class="panel" id="remote" aria-labelledby="h-rem" hidden><div class="sec"><h2 id="h-rem">Passports pushed by collectors</h2><p>Passports stored in quarantine by the backend.</p></div>
+<p>Stored by the backend in quarantine (provenance remote_collector). They are never merged into the backend's own device data.</p>
+<table><caption>Pushed passports</caption><thead><tr><th scope="col">Device</th><th scope="col">Collector</th><th scope="col">Received (unix)</th><th scope="col">Action</th></tr></thead><tbody id="rem-rows"></tbody></table></section>
+</main>
+<nav aria-label="Other edition"><a href="index.html">Back to the offline edition</a></nav>
+<script src="pwa.js"></script><script src="viewer.js"></script><script src="connect.js"></script>
+</body></html>
