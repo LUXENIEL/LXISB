@@ -6,13 +6,13 @@
 
 | Platform | File | Notes |
 |---|---|---|
-| Windows 10/11 (64-bit) | [Luxeniel-Setup-0.9.0.exe](https://github.com/LUXENIEL/LXISB/releases/download/v0.9.0/Luxeniel-Setup-0.9.0.exe) | Unsigned installer: Windows SmartScreen will warn. Needs administrator rights. |
-| Android | [Luxeniel-0.9.0.apk](https://github.com/LUXENIEL/LXISB/releases/download/v0.9.0/Luxeniel-0.9.0.apk) | Debug-signed test build (not Play Store). Allow "install unknown apps" for your browser when asked. |
+| Windows 10/11 (64-bit) | [Luxeniel-Setup-0.9.0.exe](https://luxeniel.github.io/LXISB/downloads/Luxeniel-Setup-0.9.0.exe) | Unsigned installer: Windows SmartScreen will warn. Needs administrator rights. |
+| Android | [Luxeniel-0.9.0.apk](https://luxeniel.github.io/LXISB/downloads/Luxeniel-0.9.0.apk) | Debug-signed test build (not Play Store). Allow "install unknown apps" for your browser when asked. |
 
-All releases: <https://github.com/LUXENIEL/LXISB/releases>
+Website: <https://luxeniel.github.io/LXISB/>
 
 ### Verify your download
-Compare the SHA-256 value with `SHA256SUMS` on the release page.
+Compare the SHA-256 value with [SHA256SUMS](https://luxeniel.github.io/LXISB/downloads/SHA256SUMS).
 
 - Windows (PowerShell): `Get-FileHash .\Luxeniel-Setup-0.9.0.exe -Algorithm SHA256`
 - Android/Linux: `sha256sum Luxeniel-0.9.0.apk`
